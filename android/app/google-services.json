@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "941060028839",
+    "project_id": "medovate-32026",
+    "storage_bucket": "medovate-32026.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:941060028839:android:55f9f1a385ed5dce541e82",
+        "android_client_info": {
+          "package_name": "com.example.medovate"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDY9Y8vSiIWOe8caX9sDZJpgUbPikIXaMw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:941060028839:android:65420b998b8dad40541e82",
+        "android_client_info": {
+          "package_name": "com.medovate.medovate"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDY9Y8vSiIWOe8caX9sDZJpgUbPikIXaMw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
